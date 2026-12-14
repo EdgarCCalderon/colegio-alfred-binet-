@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+/**
+ * Sistema de Diseño — Colegio Alfred Binet
+ * Referencia visual y ritmo editorial inspirados en arji.edu.mx,
+ * adaptados estrictamente a la identidad cromática y tipográfica de Alfred Binet.
+ *
+ * Fondos predominantes claros (#FFFFFF y #F8FAFC) con acentos vibrantes
+ * controlados según la identidad de cada nivel y área académica.
+ */
+@theme {
+  /* Paleta oficial de marca */
+  --color-navy: #152441;
+  --color-navy-light: #1F355E;
+  --color-navy-dark: #0E192E;
+
+  --color-green: #66AF44;
+  --color-green-dark: #549635;
+  --color-green-soft: #EEF7E9;
+
+  --color-orange: #F56D17;
+  --color-orange-dark: #D95B0C;
+  --color-orange-soft: #FEF1E8;
+
+  --color-blue: #0081CC;
+  --color-blue-dark: #006AA8;
+  --color-blue-soft: #E6F4FC;
+
+  --color-magenta: #CC007E;
+  --color-magenta-dark: #A80067;
+  --color-magenta-soft: #FCE6F3;
+
+  --color-surface: #F8FAFC;
+  --color-surface-alt: #F1F5F9;
+
+  /* Alias semánticos opcionales (brand-*) */
+  --color-brand-navy: #152441;
+  --color-brand-green: #66AF44;
+  --color-brand-orange: #F56D17;
+  --color-brand-blue: #0081CC;
+  --color-brand-magenta: #CC007E;
+  --color-brand-surface: #F8FAFC;
+}
+
+@theme inline {
+  --font-heading: var(--font-outfit), "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-nunito), "Nunito", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #152441;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    color: #152441;
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    outline: 2px solid #0081cc;
+    outline-offset: 2px;
+  }
+}
+
+/* Textura sutil de franjas diagonales claras (inspirada en la sección de oferta de referencia) */
+.bg-surface-striped {
+  background-color: #f8fafc;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(21, 36, 65, 0.018) 0px,
+    rgba(21, 36, 65, 0.018) 28px,
+    transparent 28px,
+    transparent 56px
+  );
+}
